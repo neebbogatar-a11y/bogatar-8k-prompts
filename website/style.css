@@ -1,0 +1,167 @@
+/* Global styles for the Cinematic Prompt Generator */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #f6f7fb;
+  line-height: 1.5;
+}
+
+/* Hero section with background image and overlay */
+.hero {
+  position: relative;
+  height: 50vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero-content h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.6rem;
+  color: #2e2e2e;
+}
+
+.section p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+select#cameraSelect,
+input#customInput,
+input#photoUpload {
+  width: 100%;
+  padding: 0.55rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.style-group {
+  margin-bottom: 1.5rem;
+}
+
+.style-group h3 {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.style-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.style-group input[type="checkbox"] {
+  margin-right: 0.4rem;
+}
+
+#photoPreview img {
+  max-width: 100%;
+  margin-top: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+#generate {
+  text-align: center;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.primary-btn {
+  background-color: #0078d4;
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background-color: #005fa3;
+}
+
+.secondary-btn {
+  background-color: #e7e7e7;
+  color: #333;
+}
+
+.secondary-btn:hover {
+  background-color: #d1d1d1;
+}
+
+#promptOutput {
+  width: 100%;
+  height: 160px;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background-color: #f0f2f5;
+  color: #666;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bogatar Films — Cinematic 8K Prompt Generator</title>
+  <meta name="description" content="Generate cinematic 8K prompts with high-end cameras, film aesthetics, CGI and legendary photographer styles.">
+  <link rel="icon" href="images/favicon.png">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Bogatar Films — Cinematic 8K Prompt Generator">
+  <meta property="og:description" content="Create stunning 8K prompts that blend cameras, movie looks, CGI and photo styles.">
+  <meta property="og:image" content="images/hero.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bogatar Films — Cinematic 8K Prompt Generator">
+  <meta name="twitter:description" content="Create stunning 8K prompts with cinematic and photographic styles.">
+  <meta name="twitter:image" content="images/hero.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="images/hero.png" alt="Cinematic neon cityscape at dusk" class="hero-image" loading="eager" decoding="async">
+    <div class="hero-content">
+      <div class="brand">Bogatar Films</div>
+      <h1>Cinematic Prompt&nbsp;Generator</h1>
+      <p>Create stunning <strong>8K</strong> cinematic prompts using high‑end cameras, movie aesthetics, CGI and the styles of legendary photographers.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="section">
+      <h2>What is 8K?</h2>
+      <p>8K resolution delivers a pixel count of approximately <strong>7680×4320</strong> (about 33.2&nbsp;million pixels)—four times the detail of 4K and sixteen times that of Full&nbsp;HD. This ultra‑high‑definition format provides unparalleled clarity and realism, and extra latitude for cropping during post‑production.</p>
+    </section>
+
+    <section id="cameras" class="section">
+      <h2>Choose a High‑End Camera</h2>
+      <p>Select a professional camera to anchor your prompt. Each of these bodies is capable of recording in 8K.</p>
+      <select id="cameraSelect">
+        <option value="Canon EOS R5 Mark II">Canon EOS R5 Mark II — 8K RAW video with improved cooling and Eye Control focus</option>
+        <option value="Nikon Z9">Nikon Z9 — 8K 30p & 60p recording with 2‑hour record limit and 120 fps burst shooting</option>
+        <option value="Sony A1 II">Sony A1 II — Superb 8K 30p video with highly effective in‑body stabilization</option>
+        <option value="Sony A7R V">Sony A7R V — 61 MP sensor with 8K video and AI subject‑recognition autofocus</option>
+      </select>
+    </section>
+
+    <section id="styles" class="section">
+      <h2>Select Styles</h2>
+      <div class="style-group">
+        <h3>Movie &amp; CGI Styles</h3>
+        <label><input type="checkbox" value="Blade Runner 2049" data-desc="neon‑lit futuristic cityscapes, dynamic practical lighting and foggy atmospheres">Blade Runner 2049</label>
+        <label><input type="checkbox" value="Dune" data-desc="desert landscapes with golden hues and sweeping vistas">Dune</label>
+        <label><input type="checkbox" value="Avatar" data-desc="lush bioluminescent rainforests and floating mountains">Avatar</label>
+        <label><input type="checkbox" value="CGI Fantasy" data-desc="surreal CGI worlds with otherworldly colors and cosmic portals">CGI Fantasy</label>
+        <label><input type="checkbox" value="Star Wars" data-desc="epic space opera scenes with starships and cosmic battles">Star Wars</label>
+      </div>
+      <div class="style-group">
+        <h3>Photographer Styles</h3>
+        <label><input type="checkbox" value="Ansel Adams" data-desc="black‑and‑white landscapes with meticulous attention to light and detail">Ansel Adams</label>
+        <label><input type="checkbox" value="Henri Cartier‑Bresson" data-desc="candid street photography capturing the decisive moment">Henri Cartier‑Bresson</label>
+        <label><input type="checkbox" value="Annie Leibovitz" data-desc="creative celebrity portraits with theatrical flair">Annie Leibovitz</label>
+        <label><input type="checkbox" value="Steve McCurry" data-desc="vivid portraits that capture the soul of diverse cultures">Steve McCurry</label>
+        <label><input type="checkbox" value="Richard Avedon" data-desc="minimalist black‑and‑white portraits against simple backgrounds">Richard Avedon</label>
+        <label><input type="checkbox" value="Man Ray" data-desc="surrealist compositions using experimental techniques">Man Ray</label>
+      </div>
+    </section>
+
+    <section id="custom" class="section">
+      <h2>Custom Keywords</h2>
+      <input type="text" id="customInput" placeholder="Add your own descriptors (e.g., foggy night, futuristic architecture)">
+    </section>
+
+    <section id="upload" class="section">
+      <h2>Upload Your Photo</h2>
+      <p>Optionally upload a reference image to personalize your prompt. The image is never stored on a server—it's only used within your browser.</p>
+      <input type="file" id="photoUpload" accept="image/*">
+      <div id="photoPreview"></div>
+    </section>
+
+    <section id="generate" class="section">
+      <button id="generateButton" class="primary-btn">Generate Prompt</button>
+      <textarea id="promptOutput" readonly placeholder="Your cinematic prompt will appear here..."></textarea>
+      <button id="copyButton" class="secondary-btn" onclick="copyPrompt()">Copy Prompt</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Bogatar Films — Create your own 8K cinematic scenes inspired by film, art, CGI and photography.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
